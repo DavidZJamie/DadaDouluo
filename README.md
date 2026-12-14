@@ -6,22 +6,24 @@
 
 | 平台 | 下载 | 当前客户端版本 | 运行方式 |
 | --- | --- | --- | --- |
-| Windows x64 | [下载 EXE](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Windows-x64.exe) | 2.9 | 单文件，下载后双击运行 |
-| Android 8.0 及以上 | [下载 APK](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Android.apk) | 1.9 | 下载到安卓设备后按系统提示安装，横屏游玩 |
+| Windows x64 | [下载 EXE](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Windows-x64.exe) | 3.0 | 单文件，下载后双击运行 |
+| Android 8.0 及以上 | [下载 APK](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Android.apk) | 2.0 | 下载到安卓设备后按系统提示安装，横屏游玩 |
 
 单机对战无需联网。Windows 版本未进行商业代码签名。Android 版本使用发布密钥签名。
 
-## 本次更新 · v1.9.0
+## 本次更新 · v2.0.0
 
-「练习手册」更名为「海神九考」，原进度保留。对攻或互控完全抵消时，双方仍各付全额魂力，群体和多段招式只扣一次。
+新增云端联机。电脑和安卓手机在不同网络下也能用六位房间码一起玩，无需注册或填写服务器地址。
 
 ## 操作与联机
 
 - 电脑左键选招，再点场地或目标确认。右键打开卡牌，点击牌面查看线下手势。
 - 手机轻点选招，再点场地或目标确认。长按图标可查看卡牌。
 - 进入「人物与配招 → 手绘人物」可以自己画角色。
-- 在同一可信局域网内，房主选「联网对战 → 本机开房」并复制邀请，另一方选「加入房间」。不同网络下需要可达的主机地址或独立房间服务。房间码本身不提供网络穿透。
-- 联机请使用 Windows 2.9 或 Android 1.9。若使用独立房间服务，请同步更新服务端。
+- 房主进入「联网对战 → 云端联机」，点「云端开房」，设置人数和规则后点「创建房间」。把六位房间码私发给朋友。
+- 朋友在「云端联机」输入房间码，点「加入房间」。等人到齐后，房主点「开始对战」。
+- 云端对局会将本局昵称、外观与手绘、配招和对战动作等发送到服务器。请勿公开房间码。服务器闲置后首次连接可能稍慢，若服务重启，请重新开房。
+- 局域网仍可选择「本机开房」。房主复制完整邀请，朋友在「直连加入」中粘贴邀请。
 
 ## 版本更新
 
@@ -31,7 +33,7 @@
 
 | 安装包 | SHA-256 |
 | --- | --- |
-| Windows | `0f5e503b606de5d5a1303e50e17eda138d17664049993656b6f8b8b479d40388` |
-| Android | `6c95d8cc17fb8ab543fefbf5c4461c4b58d750726f23fb52850f6a2b21269f4c` |
+| Windows | `a1a83c46f45e361be14618b5fd76ce5266403697dabb61ed74fd9dbd960c02b8` |
+| Android | `93a454c13e6ceaa7795e2c3a169c0ae163084b0091e09e270c671929b6b8cddf` |
 
 作者 @赵大皮
