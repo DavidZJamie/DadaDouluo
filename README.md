@@ -1,19 +1,19 @@
 # 哒哒斗罗
 
-一款从课间手势游戏改编的同步回合对战游戏。拍两下手，同时出招。可以画自己的火柴人，与朋友联机，也可以从练习手册里的九节实战课入门。
+一款从课间手势游戏改编的同步回合对战游戏。拍两下手，同时出招。可以画自己的火柴人，与朋友联机，也可以通过「海神九考」练习出招。
 
 ## 下载最新版
 
 | 平台 | 下载 | 当前客户端版本 | 运行方式 |
 | --- | --- | --- | --- |
-| Windows x64 | [下载 EXE](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Windows-x64.exe) | 2.8 | 单文件，下载后双击运行 |
-| Android 8.0 及以上 | [下载 APK](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Android.apk) | 1.8 | 下载到安卓设备后按系统提示安装，横屏游玩 |
+| Windows x64 | [下载 EXE](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Windows-x64.exe) | 2.9 | 单文件，下载后双击运行 |
+| Android 8.0 及以上 | [下载 APK](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Android.apk) | 1.9 | 下载到安卓设备后按系统提示安装，横屏游玩 |
 
 单机对战无需联网。Windows 版本未进行商业代码签名。Android 版本使用发布密钥签名。
 
-## 本次更新 · v1.8.0
+## 本次更新 · v1.9.0
 
-练习手册扩充到九课，新增对攻抵消、火焰破控、持续防御、三层反噬和团战友伤练习。
+「练习手册」更名为「海神九考」，原进度保留。对攻或互控完全抵消时，双方仍各付全额魂力，群体和多段招式只扣一次。
 
 ## 操作与联机
 
@@ -21,7 +21,7 @@
 - 手机轻点选招，再点场地或目标确认。长按图标可查看卡牌。
 - 进入「人物与配招 → 手绘人物」可以自己画角色。
 - 在同一可信局域网内，房主选「联网对战 → 本机开房」并复制邀请，另一方选「加入房间」。不同网络下需要可达的主机地址或独立房间服务。房间码本身不提供网络穿透。
-- 联机请使用 Windows 2.8 或 Android 1.8。若使用独立房间服务，请同步更新服务端。
+- 联机请使用 Windows 2.9 或 Android 1.9。若使用独立房间服务，请同步更新服务端。
 
 ## 版本更新
 
@@ -31,7 +31,7 @@
 
 | 安装包 | SHA-256 |
 | --- | --- |
-| Windows | `bb7c6d0791c3fc5e3fac0f87b0d4fd618eb69dbe8b94138149106b5f6413489c` |
-| Android | `7d822845fac5fb874f9f5c1bfc51cfcdecbb174c77ee82f06b123f969388cbb4` |
+| Windows | `0f5e503b606de5d5a1303e50e17eda138d17664049993656b6f8b8b479d40388` |
+| Android | `6c95d8cc17fb8ab543fefbf5c4461c4b58d750726f23fb52850f6a2b21269f4c` |
 
 作者 @赵大皮
