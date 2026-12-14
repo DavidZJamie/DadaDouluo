@@ -6,14 +6,14 @@
 
 | 平台 | 下载 | 当前客户端版本 | 运行方式 |
 | --- | --- | --- | --- |
-| Windows x64 | [下载 EXE](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Windows-x64.exe) | 2.4 | 单文件，下载后双击运行 |
-| Android 8.0 及以上 | [下载 APK](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Android.apk) | 1.4 | 下载到安卓设备后按系统提示安装，横屏游玩 |
+| Windows x64 | [下载 EXE](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Windows-x64.exe) | 2.5 | 单文件，下载后双击运行 |
+| Android 8.0 及以上 | [下载 APK](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Android.apk) | 1.5 | 下载到安卓设备后按系统提示安装，横屏游玩 |
 
 单机对战无需联网。Windows 版本未进行商业代码签名。Android 版本使用发布密钥签名。
 
-## 本次更新 · v1.4.0
+## 本次更新 · v1.5.0
 
-修复了当回合受到控制时防御失效的问题。现在可以分别调节背景音乐和游戏音效。
+使用普通防御时被控，格挡会持续到解控。三档人机都会根据对手保持的防御姿势调整出招。
 
 ## 操作与联机
 
@@ -21,7 +21,7 @@
 - 手机轻点选招，再点场地或目标确认。长按图标可查看卡牌。
 - 进入「人物与配招 → 手绘人物」可以自己画角色。
 - 在同一可信局域网内，房主选「联网对战 → 本机开房」并复制邀请，另一方选「加入房间」。不同网络下需要可达的主机地址或独立房间服务。房间码本身不提供网络穿透。
-- 联机请使用 Windows 2.4 或 Android 1.4。若使用独立房间服务，请同步更新服务端。
+- 联机请使用 Windows 2.5 或 Android 1.5。若使用独立房间服务，请同步更新服务端。
 
 ## 版本更新
 
@@ -31,7 +31,7 @@
 
 | 安装包 | SHA-256 |
 | --- | --- |
-| Windows | `8488543741c3282bf505c53d0ae1b6ff23e3d922d8a7152720c59db3928de54e` |
-| Android | `8411f0fbd0761f064a364a89e9d777024cb4893c585503a0295e67ff686a5197` |
+| Windows | `14967d8cd8d3188debe41228f28788d0b1ae78ec26fb0d6a02d20998e413df88` |
+| Android | `a344bfad5cfbfedf322a1647ff5621a6a6b6347035473667d6ed40b5c392e339` |
 
 作者 @赵大皮
