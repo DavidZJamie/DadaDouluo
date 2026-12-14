@@ -6,10 +6,18 @@
 
 | 平台 | 下载 | 当前客户端版本 | 运行方式 |
 | --- | --- | --- | --- |
-| Windows x64 | [下载 EXE](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Windows-x64.exe) | 2.0 | 单文件，下载后双击运行 |
-| Android 8.0 及以上 | [下载 APK](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Android.apk) | 1.0 | 下载到安卓设备后按系统提示安装，横屏游玩 |
+| Windows x64 | [下载 EXE](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Windows-x64.exe) | 2.1 | 单文件，下载后双击运行 |
+| Android 8.0 及以上 | [下载 APK](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Android.apk) | 1.1 | 下载到安卓设备后按系统提示安装，横屏游玩 |
 
 单机对战无需联网。Windows 版本未进行商业代码签名。Android 版本使用发布密钥签名。
+
+## 本次更新 · v1.1.0
+
+- 白虎护身障和白虎金刚变在当轮先于突刺和控制生效。即使当轮被控，已获得的护盾也会保留。
+- 攻击被打断后会停在半途，箭头显示防守方向。只有被指向的角色回击，才会消耗封存魂力。抵消时会显示具体点数。
+- 想先试试这个变化，可以进入「练习手册 → 束缚与返还」，用缠绕打断对手的白虎烈光波。
+
+联机请搭配 Windows 2.1、Android 1.1 和同批次房间服务。旧房主或旧服务端会沿用旧规则。
 
 ## 操作与联机
 
@@ -27,7 +35,7 @@
 
 | 安装包 | SHA-256 |
 | --- | --- |
-| Windows | `4a7d22060dc4ce5ba644a9b5c9cb6670199a6e835cf177fb51b4562f9d0e9922` |
-| Android | `7a644b7791d4569a2833d159812f7738a50d708833feb5d4794a8f0ef59eee58` |
+| Windows | `ddd401f8b84e2e85a6b1ed2f9cceb0b8fe5293d879551fdd380c7848650da169` |
+| Android | `fdd8ca26c6df43ab4e50eac46eacf742105af7cac04aad939b8b57c612487e30` |
 
 作者 @赵大皮
