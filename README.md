@@ -6,19 +6,25 @@
 
 | 平台 | 下载 | 当前客户端版本 | 运行方式 |
 | --- | --- | --- | --- |
-| Windows x64 | [下载 EXE](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Windows-x64.exe) | 2.2 | 单文件，下载后双击运行 |
-| Android 8.0 及以上 | [下载 APK](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Android.apk) | 1.2 | 下载到安卓设备后按系统提示安装，横屏游玩 |
+| Windows x64 | [下载 EXE](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Windows-x64.exe) | 2.2.1 | 单文件，下载后双击运行 |
+| Android 8.0 及以上 | [下载 APK](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Android.apk) | 1.2.1 | 下载到安卓设备后按系统提示安装，横屏游玩 |
 
 单机对战无需联网。Windows 版本未进行商业代码签名。Android 版本使用发布密钥签名。
 
-## 本次更新 · v1.2.0
+## 本次更新 · v1.2.1
+
+Windows 2.2.1 和 Android 1.2.1 现已内置完整版《1967》。从主菜单进入战斗时，音乐从当前进度继续播放，循环处做了淡入淡出。可以用声音开关同时关闭配乐和音效。
+
+本次更新沿用上一版存档和联机服务，游戏规则保持不变。
+
+## 上一版玩法更新 · v1.2.0
 
 - 修炼和护盾会先于控制生效。同轮被缠绕，仍能获得这一轮的修炼收益。
 - 蛛网束缚改为单体，消耗 4 点魂力，命中后再控制 5 个完整回合。寄生仍为群体控制，持续 3 个完整回合。
 - 更新了风火轮、大风火轮、寄生和蛛网束缚的手势图。卡牌会标红火焰伤害，加粗控制时长。
 - 调整了高手难度的人机策略，加入循环配乐，可用声音开关控制。
 
-联机请搭配 Windows 2.2、Android 1.2 和同批次房间服务。旧房主或旧服务端会沿用旧的修炼与蛛网束缚规则。
+联机请使用 Windows 2.2.1 或 Android 1.2.1。独立房间服务可继续使用 v1.2.0 对应的版本。
 
 ## 操作与联机
 
@@ -36,7 +42,7 @@
 
 | 安装包 | SHA-256 |
 | --- | --- |
-| Windows | `e0c0d597a27f52974aeaab28719bd5dc46e5123b633b3d1e5d8d5cfe1c2530be` |
-| Android | `f087ad732421c47980a4910c840b31298da4b838e63fceda0d444491bfb13da4` |
+| Windows | `266a379724c3824b19fa4352a0ed29ac4625c27c8b66b3cbc310e10218740f05` |
+| Android | `cfa84881f9617029a99735e4d54883c85cd538c7d22cd1f974d0f1e894225fbf` |
 
 作者 @赵大皮
