@@ -6,18 +6,19 @@
 
 | 平台 | 下载 | 当前客户端版本 | 运行方式 |
 | --- | --- | --- | --- |
-| Windows x64 | [下载 EXE](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Windows-x64.exe) | 2.1 | 单文件，下载后双击运行 |
-| Android 8.0 及以上 | [下载 APK](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Android.apk) | 1.1 | 下载到安卓设备后按系统提示安装，横屏游玩 |
+| Windows x64 | [下载 EXE](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Windows-x64.exe) | 2.2 | 单文件，下载后双击运行 |
+| Android 8.0 及以上 | [下载 APK](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Android.apk) | 1.2 | 下载到安卓设备后按系统提示安装，横屏游玩 |
 
 单机对战无需联网。Windows 版本未进行商业代码签名。Android 版本使用发布密钥签名。
 
-## 本次更新 · v1.1.0
+## 本次更新 · v1.2.0
 
-- 白虎护身障和白虎金刚变在当轮先于突刺和控制生效。即使当轮被控，已获得的护盾也会保留。
-- 攻击被打断后会停在半途，箭头显示防守方向。只有被指向的角色回击，才会消耗封存魂力。抵消时会显示具体点数。
-- 想先试试这个变化，可以进入「练习手册 → 束缚与返还」，用缠绕打断对手的白虎烈光波。
+- 修炼和护盾会先于控制生效。同轮被缠绕，仍能获得这一轮的修炼收益。
+- 蛛网束缚改为单体，消耗 4 点魂力，命中后再控制 5 个完整回合。寄生仍为群体控制，持续 3 个完整回合。
+- 更新了风火轮、大风火轮、寄生和蛛网束缚的手势图。卡牌会标红火焰伤害，加粗控制时长。
+- 调整了高手难度的人机策略，加入循环配乐，可用声音开关控制。
 
-联机请搭配 Windows 2.1、Android 1.1 和同批次房间服务。旧房主或旧服务端会沿用旧规则。
+联机请搭配 Windows 2.2、Android 1.2 和同批次房间服务。旧房主或旧服务端会沿用旧的修炼与蛛网束缚规则。
 
 ## 操作与联机
 
@@ -35,7 +36,7 @@
 
 | 安装包 | SHA-256 |
 | --- | --- |
-| Windows | `ddd401f8b84e2e85a6b1ed2f9cceb0b8fe5293d879551fdd380c7848650da169` |
-| Android | `fdd8ca26c6df43ab4e50eac46eacf742105af7cac04aad939b8b57c612487e30` |
+| Windows | `e0c0d597a27f52974aeaab28719bd5dc46e5123b633b3d1e5d8d5cfe1c2530be` |
+| Android | `f087ad732421c47980a4910c840b31298da4b838e63fceda0d444491bfb13da4` |
 
 作者 @赵大皮
