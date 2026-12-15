@@ -6,12 +6,14 @@
 
 | 平台 | 下载 | 当前客户端版本 | 运行方式 |
 | --- | --- | --- | --- |
-| Windows x64 | [下载 EXE](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Windows-x64.exe) | 3.1 | 单文件，下载后双击运行 |
+| Windows x64 | [下载 EXE](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Windows-x64.exe) | 3.2 | 单文件，下载后双击运行 |
 | Android 8.0 及以上 | [下载 APK](https://github.com/DavidZJamie/DadaDouluo/raw/refs/heads/main/DadaDouluo-Android.apk) | 2.1 | 下载到安卓设备后按系统提示安装，横屏游玩 |
 
 单机对战无需联网。Windows 版本未进行商业代码签名。Android 版本使用发布密钥签名。
 
-## 本次更新 · v2.1.0
+## 本次更新 · v2.1.1
+
+Windows 3.2 的更新下载器支持跟随系统代理，改善部分网络下检查更新时的连接超时。Android 保持 2.1。
 
 - **幽冥突刺**　先亮招，只能看到招式，所有人的指向保密。选好一名目标后与其他攻击一起结算。突刺消耗 3 点魂力，造成 1 点伤害，可以被束缚打断或与对方攻击抵消。
 - **海神九考第四考**　看清谁在格挡，选用火线的人。到结算时再看火线瞄准了谁，体验两招同时抵消。
@@ -30,18 +32,19 @@
 
 ## 版本更新
 
-首次使用请通过上方链接安装 Windows 3.1 或 Android 2.1。之后在主菜单点「检查更新」，发现新版本时点「下载更新」。游戏会从本项目获取签名清单和相应的安装包，校验通过才会显示安装按钮。
+首次使用请通过上方链接安装 Windows 3.2 或 Android 2.1。之后在主菜单点「检查更新」，发现新版本时点「下载更新」。游戏会从本项目获取签名清单和相应的安装包，校验通过才会显示安装按钮。
 
 - Windows 请将游戏保存在可写入的文件夹，点「更新并重启」。旧版以 .bak.exe 结尾，保存在同一文件夹。
 - 安卓点「安装新版」并按系统提示确认。若系统要求允许本游戏安装应用，可在授权后返回游戏再点一次「安装新版」。请直接覆盖安装以保留本机存档。
 - 若访问 GitHub 出现网络问题，可稍后重试或使用上方链接。离线游戏可正常游玩。
+
 需要旧版本时，可从[版本标签](https://github.com/DavidZJamie/DadaDouluo/tags)选择对应版本，再打开该版本目录中的安装包下载。
 
 ## SHA-256 校验值
 
 | 安装包 | SHA-256 |
 | --- | --- |
-| Windows | `91af14f0be63d95b57d517b53dca2380b6857ea2dcec875e842317888c1b4470` |
+| Windows | `f2a12f374cf011cf24a7c5ebc0ebc5cc6e2a370e0e592168f37bfc5710866b6e` |
 | Android | `74e0409f15d6c3f959cb860b3c2a169b1cdf9ff948af5db6eb8f73cca7729cf1` |
 
 作者 @赵大皮
